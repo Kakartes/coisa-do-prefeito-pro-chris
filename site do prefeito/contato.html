@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato — Campanha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">CN</div>
+        <div>
+          <h1 class="candidate-name">Nome do Candidato</h1>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h2>Fale com a equipe</h2>
+    <form class="contact-form" action="#" method="post">
+      <label for="c-name">Nome</label>
+      <input id="c-name" name="name" required>
+      <label for="c-email">E-mail</label>
+      <input id="c-email" name="email" type="email" required>
+      <label for="c-message">Mensagem</label>
+      <textarea id="c-message" name="message" rows="5" required></textarea>
+      <button type="submit" class="btn primary">Enviar mensagem</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Nome do Candidato</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

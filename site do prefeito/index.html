@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Candidato — Nome do Candidato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">CN</div>
+        <div>
+          <h1 class="candidate-name">Nome do Candidato</h1>
+          <p class="subtitle">Compromisso com a comunidade</p>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="sobre.html">Sobre</a>
+        <a href="#propostas">Propostas</a>
+        <a href="#eventos">Eventos</a>
+        <a href="contato.html" class="btn">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Um novo caminho para nossa cidade</h2>
+          <p>Transparência, trabalho e participação popular. Conheça as propostas e participe da campanha.</p>
+          <div class="hero-actions">
+            <a href="sobre.html" class="btn primary">Sobre</a>
+            <a href="contato.html" class="btn outline">Contato</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="profile-image">
+            <img src="https://cdn0.peritoanimal.com.br/pt/razas/5/1/8/leopardo-das-neves_815_0_1200.jpg" alt="Foto do candidato">
+          </div>
+          <p class="profile-title">Nome do Candidato</p>
+          <p class="profile-role">Candidato a Prefeito</p>
+          <a href="contato.html" class="btn">Fale com a equipe</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="container section about">
+      <h3>Sobre</h3>
+      <p>Breve texto apresentando o candidato, sua história, experiência e valores. Escreva aqui um parágrafo conciso e inspirador sobre por que o eleitor deve confiar no candidato.</p>
+    </section>
+
+    <section id="propostas" class="container section proposals">
+      <h3>Propostas</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Educação</h4>
+          <p>Melhorias nas escolas, capacitação de professores e mais investimento em atividades extracurriculares.</p>
+        </article>
+        <article class="card">
+          <h4>Saúde</h4>
+          <p>Ampliação de atendimento básico, horários estendidos e programas de prevenção.</p>
+        </article>
+        <article class="card">
+          <h4>Segurança</h4>
+          <p>Parceria com comunidades para prevenção e modernização da infraestrutura de segurança pública.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="eventos" class="container section events">
+      <h3>Próximos eventos</h3>
+      <ul>
+        <li><strong>22/06</strong> - Encontro com moradores do bairro Centro</li>
+        <li><strong>27/06</strong> - Palestra aberta sobre educação</li>
+      </ul>
+    </section>
+
+
+
+    <section id="contato" class="container section contact">
+      <h3>Contato</h3>
+      <p>Envie uma mensagem para a equipe da campanha.</p>
+      <form class="contact-form" action="#" method="post">
+        <label for="c-name">Nome</label>
+        <input id="c-name" name="name" required>
+        <label for="c-email">E-mail</label>
+        <input id="c-email" name="email" type="email" required>
+        <label for="c-message">Mensagem</label>
+        <textarea id="c-message" name="message" rows="5" required></textarea>
+        <button type="submit" class="btn primary">Enviar mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Nome do Candidato — Todos os direitos reservados.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Atualiza ano no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

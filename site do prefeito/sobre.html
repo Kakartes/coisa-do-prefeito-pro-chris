@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre — Nome do Candidato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">CN</div>
+        <div>
+          <h1 class="candidate-name">Nome do Candidato</h1>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h2>Sobre o candidato</h2>
+    <p>Aqui você coloca uma biografia mais completa, trajetória, realizações e visão de governo. Use este espaço para detalhar experiência e compromissos com a população.</p>
+    <p>Adicione fotos, documentos de propostas e links para redes sociais.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Nome do Candidato</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
